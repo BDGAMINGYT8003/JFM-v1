@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+  <title>Industrial Self-Destruct</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dseg@0.46.0/css/dseg.css">
+  <link rel="stylesheet" href="/src/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <i class="fa-solid fa-radiation"></i>
+        <span>Self-Destruct Console</span>
+      </div>
+      <div class="controls">
+        <label class="timer-label">
+          <i class="fa-regular fa-clock"></i>
+          <input id="duration" type="number" min="10" max="86400" step="10" value="1800" />
+          <span>s</span>
+        </label>
+        <button id="apply" class="tonal"><i class="fa-solid fa-sliders"></i> Apply</button>
+        <button id="reset" class="text"><i class="fa-solid fa-rotate-left"></i> Reset Session</button>
+        <button id="audio" class="text"><i class="fa-solid fa-volume-high"></i></button>
+      </div>
+    </header>
+    <main>
+      <div id="canvas-wrap">
+        <canvas id="scene"></canvas>
+        <div id="timer" aria-live="polite">00:30:00</div>
+      </div>
+      <footer class="hint">Drag the transparent cover aside, then press the red button. Once pressed, it stays down for this session.</footer>
+    </main>
+  </div>
+  <audio id="tick" src="/audio/ticking.mp3" preload="auto"></audio>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

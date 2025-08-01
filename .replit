@@ -1,0 +1,8 @@
+# Specifies the Replit environment and run command.
+
+# Use the Node.js environment
+language = "nodejs"
+
+# The command to execute when the "Run" button is pressed.
+# It first installs dependencies, then starts the Vite development server.
+run = "npm i && npm run dev"
